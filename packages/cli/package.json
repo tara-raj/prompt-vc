@@ -1,0 +1,25 @@
+{
+  "name": "@prompt-vc/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "promptvc": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@prompt-vc/core": "*",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1"
+  }
+}
